@@ -1,0 +1,15 @@
+MODULE 05 — SUBMISSION CHECKLIST
+
+[ ] Create a GitHub repository named Python-REST-API-Development
+[ ] Upload all project files and folders from this ZIP
+[ ] Check that main.py, database.py, requirements.txt and README.md are present
+[ ] Check that tests/test_api.py is uploaded
+[ ] Commit the uploaded files
+[ ] Open README.md on GitHub and verify that it displays correctly
+[ ] Copy the GitHub repository link
+[ ] Prepare a LinkedIn post with the repository link
+
+Important:
+- Upload the tests folder with test_api.py inside it.
+- Do not upload .env files or real API secrets.
+- tasks.db is generated automatically when the API runs; it need not be uploaded.
